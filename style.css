@@ -1,0 +1,96 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  background: #2c5aa0;
+  color: white;
+  padding: 15px;
+}
+
+.header-img {
+  width: 120px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+nav {
+  margin-top: 10px;
+}
+
+nav a {
+  display: inline-block;
+  color: white;
+  text-decoration: none;
+  background: #1d4ed8;
+  padding: 8px 14px;
+  border-radius: 15px;
+  margin-right: 6px;
+}
+
+nav a:hover {
+  background: #0f172a;
+}
+
+.anim-box {
+  overflow: hidden;
+  margin-top: 10px;
+}
+
+.anim-text {
+  display: inline-block;
+  animation: slide 8s linear infinite;
+}
+
+@keyframes slide {
+  from { transform: translateX(100%); }
+  to { transform: translateX(-100%); }
+}
+
+main {
+  padding: 20px;
+}
+
+section, article {
+  margin-bottom: 15px;
+}
+
+aside {
+  background: #eee;
+  padding: 15px;
+  margin: 0 20px 20px;
+}
+
+footer {
+  background: #222;
+  color: white;
+  padding: 20px;
+}
+
+.footer-grid {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.footer-grid div {
+  flex: 1;
+  min-width: 150px;
+}
+
+.copy {
+  text-align: center;
+  margin-top: 15px;
+}
+
+@media (max-width: 600px) {
+  nav a {
+    display: block;
+    margin-bottom: 6px;
+  }
+  .footer-grid {
+    flex-direction: column;
+  }
+}
